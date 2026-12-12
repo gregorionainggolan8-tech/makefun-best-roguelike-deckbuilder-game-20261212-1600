@@ -1,5 +1,10 @@
 # EMBERFERRY
 
+[![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/gregorionainggolan8-tech/makefun-best-roguelike-deckbuilder-game-20261212-1600/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/gregorionainggolan8-tech/makefun-best-roguelike-deckbuilder-game-20261212-1600/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+
+
 A complete, original roguelike deckbuilder in the browser. Wren, last
 lantern-keeper of the ash river, ferries the drowned toward a sunken
 lighthouse across 12 landings — battles, elites, rests, shops, events and
